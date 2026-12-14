@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Homeowner OS — TemplateCalm</title>
+<meta name="description" content="Maintenance, warranties, appliances, vendors, and costs — everything about your home in one system. Works on the free Notion plan. 14-day money-back guarantee.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--teal:#0B2E2F;--teal2:#0F3D3E;--teal3:#155E5F;--amber:#F59E0B;--amber2:#FBBF24;--ink:#14202B;--muted:#5B6B7A;--line:#E4EAF0;--bg:#F7F9FA;--radius:18px;--shadow:0 1px 2px rgba(11,46,47,.05),0 10px 30px -12px rgba(11,46,47,.18)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  nav{position:sticky;top:0;z-index:50;background:rgba(11,46,47,.92);backdrop-filter:blur(10px);color:#fff}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;max-width:1040px;margin:0 auto}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;text-decoration:none}
+  .logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--amber),var(--amber2));display:grid;place-items:center;color:var(--teal);font-family:'Fraunces',serif;font-weight:700}
+  .logo em{font-style:normal;color:var(--amber2)}
+  .nav-links{display:flex;gap:24px;font-size:.92rem;font-weight:500}
+  .nav-links a{text-decoration:none;color:#C7D6D6}
+  .nav-cta{background:var(--amber);color:var(--teal)!important;font-weight:700;padding:8px 16px;border-radius:999px}
+  @media(max-width:640px){.nav-links a:not(.nav-cta){display:none}}
+  header{color:#fff;padding:72px 0 64px;text-align:center}
+  .crumb{font-size:.85rem;color:rgba(255,255,255,.75);margin-bottom:18px}
+  .crumb a{color:var(--amber2);text-decoration:none;font-weight:600}
+  h1{font-family:'Fraunces',serif;font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.15;max-width:780px;margin:0 auto 16px}
+  .sub{color:rgba(255,255,255,.85);font-size:1.08rem;max-width:640px;margin:0 auto 30px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:12px;transition:transform .15s ease}
+  .btn-amber{background:linear-gradient(135deg,var(--amber),var(--amber2));color:var(--teal);box-shadow:0 12px 28px -10px rgba(245,158,11,.65)}
+  .btn-amber:hover{transform:translateY(-2px)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+  .hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .hero-note{margin-top:18px;font-size:.88rem;color:rgba(255,255,255,.7)}
+  main{padding:56px 0 8px}
+  h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,3.2vw,2.2rem);color:var(--teal);margin:52px 0 14px}
+  h2:first-child{margin-top:0}
+  .lead{color:var(--muted);max-width:720px;margin-bottom:24px}
+  .who{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .who-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .who-card b{display:block;margin-bottom:6px;color:var(--teal)}
+  .who-card p{color:var(--muted);font-size:.93rem}
+  .feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .feat-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:flex;gap:14px}
+  .feat-item svg{flex:none;margin-top:3px}
+  .feat-item b{display:block;font-size:.98rem}
+  .feat-item p{color:var(--muted);font-size:.9rem}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  th,td{padding:15px 18px;text-align:left;font-size:.95rem;border-bottom:1px solid var(--line)}
+  th{background:var(--teal2);color:#fff}
+  th .p{color:var(--amber2)}
+  tr:last-child td{border-bottom:none}
+  td.c,th.c{text-align:center}
+  .check{color:var(--teal3);font-weight:800}
+  .dash{color:#B6C2CC}
+  .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:8px}
+  .tier{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .tier.best{border:2px solid var(--amber);position:relative}
+  .tier .flag{position:absolute;top:-13px;left:24px;background:var(--amber);color:var(--teal);font-size:.72rem;font-weight:800;letter-spacing:.06em;padding:4px 12px;border-radius:999px}
+  .tier h3{font-size:1.1rem;color:var(--teal)}
+  .tier .price{font-size:2.2rem;font-weight:800;color:var(--teal);margin:10px 0 2px}
+  .tier .per{color:var(--muted);font-size:.88rem;margin-bottom:18px}
+  .tier ul{list-style:none;margin-bottom:24px;flex:1}
+  .tier li{padding:7px 0 7px 28px;position:relative;font-size:.94rem;color:#33424F}
+  .tier li::before{content:"✓";position:absolute;left:0;color:var(--teal3);font-weight:800}
+  .tier .btn{text-align:center}
+  .btn-teal{background:var(--teal2);color:#fff}
+  .guarantee-line{text-align:center;font-size:.8rem;color:var(--muted);margin-top:10px}
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+  summary{font-weight:700;cursor:pointer;color:var(--teal)}
+  details p{color:var(--muted);margin-top:10px;font-size:.95rem}
+  .cta{margin:64px 0 76px;background:radial-gradient(700px 320px at 90% -20%,rgba(245,158,11,.35),transparent 60%),linear-gradient(150deg,var(--teal2),var(--teal));border-radius:24px;color:#fff;text-align:center;padding:52px 28px}
+  .cta h2{color:#fff;margin:0 0 12px}
+  .cta p{color:#C7D6D6;max-width:540px;margin:0 auto 26px}
+  footer{border-top:1px solid var(--line);padding:32px 0 42px;color:var(--muted);font-size:.9rem}
+  .foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--teal2);font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<nav><div class="nav-in">
+  <a class="logo" href="index.html"><span class="logo-mark">T</span>Template<em>Calm</em></a>
+  <div class="nav-links"><a href="index.html#templates">Templates</a><a href="index.html#how">How it works</a><a href="index.html#faq">FAQ</a><a class="nav-cta" href="https://whop.com/osama-rizk">Visit the store</a></div>
+</div></nav>
+
+<header style="background:radial-gradient(900px 460px at 85% -10%,rgba(245,158,11,.30),transparent 60%),linear-gradient(150deg,#4A2E08,#B97A1E)">
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">TemplateCalm</a> · New Homeowners</p>
+    <h1>Your first year in a new home, organised.</h1>
+    <p class="sub">Maintenance, warranties, appliances, vendors, and costs — everything about your home in one system.</p>
+    <div class="hero-btns">
+      <a class="btn btn-amber" href="#pricing">See pricing</a>
+      <a class="btn btn-ghost" href="#features">What's inside</a>
+    </div>
+    <p class="hero-note">Works on the free Notion plan · Instant delivery · 14-day money-back guarantee</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Who it's for</h2>
+  <p class="lead">If one of these sounds like you, this system was built for your exact situation.</p>
+  <div class="who"><div class="who-card"><b>First-time homeowners</b><p>The manual your house didn&#x27;t come with: what to maintain, when, and what it costs.</p></div><div class="who-card"><b>New movers</b><p>Rooms, appliances, warranties, and vendors captured once, findable forever.</p></div><div class="who-card"><b>Budget-conscious owners</b><p>An annual cost forecast so home expenses stop arriving as surprises.</p></div></div>
+
+  <h2 id="features">What's inside</h2>
+  <p class="lead">Realistic sample data is included, so you see exactly how everything works before you enter a single thing of your own.</p>
+  <div class="feat"><div class="feat-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#155E5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>Maintenance calendar</b><p>Seasonal tasks scheduled before they become repairs.</p></div></div><div class="feat-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#155E5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>Warranty &amp; appliance tracker</b><p>Purchase dates, warranty expiry, manuals, and service history in one place.</p></div></div><div class="feat-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#155E5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>Annual cost forecast</b><p>See what your home will cost this year — utilities, services, subscriptions — before it happens.</p></div></div><div class="feat-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#155E5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>Vendor directory</b><p>Every plumber, electrician, and cleaner with rates and history.</p></div></div><div class="feat-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#155E5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>Rooms &amp; inventory</b><p>What&#x27;s where, room by room, including the things you&#x27;d claim on insurance.</p></div></div><div class="feat-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#155E5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>This Week page</b><p>One view of what&#x27;s due, what&#x27;s booked, and what&#x27;s waiting.</p></div></div></div>
+
+  <h2>Core vs Bundle</h2>
+  <p class="lead">Both tiers are complete systems. The Bundle adds the specialist packs.</p>
+  <table>
+    <tr><th>Feature</th><th class="c">Core <span class="p">$19</span></th><th class="c">Bundle <span class="p">$29</span></th></tr>
+    <tr><td>Maintenance, warranties &amp; appliances</td><td class="c"><span class=check>✓</span></td><td class="c"><span class=check>✓</span></td></tr><tr><td>Rooms, vendors &amp; cost forecast</td><td class="c"><span class=check>✓</span></td><td class="c"><span class=check>✓</span></td></tr><tr><td>Utilities &amp; home value tracking</td><td class="c"><span class=check>✓</span></td><td class="c"><span class=check>✓</span></td></tr><tr><td>Insurance Claims tracker</td><td class="c"><span class=dash>—</span></td><td class="c"><span class=check>✓</span></td></tr><tr><td>Emergency Info Card</td><td class="c"><span class=dash>—</span></td><td class="c"><span class=check>✓</span></td></tr><tr><td>Contractor Quotes comparison</td><td class="c"><span class=dash>—</span></td><td class="c"><span class=check>✓</span></td></tr><tr><td>Project Materials tracking</td><td class="c"><span class=dash>—</span></td><td class="c"><span class=check>✓</span></td></tr>
+  </table>
+
+  <h2 id="pricing">Choose your tier</h2>
+  <p class="lead">One-time payment. Yours forever, with free lifetime updates.</p>
+  <div class="tiers"><div class="tier">
+        <h3>Core</h3><div class="price">$19</div><p class="per">The complete first-year system · one-time payment</p>
+        <ul><li>14 databases, ready with sample data</li><li>Maintenance + warranty tracking</li><li>Annual cost forecast</li><li>Start Here guide included</li></ul>
+        <a class="btn btn-teal" href="https://whop.com/osama-rizk/new-homeowner-os-notion-template-for-your-first-year-in-a-new-home/">Get the Core</a>
+        <p class="guarantee-line">14-day money-back guarantee</p></div><div class="tier best"><span class=flag>BEST VALUE</span>
+        <h3>Bundle</h3><div class="price">$29</div><p class="per">Core + protection & projects packs · one-time payment</p>
+        <ul><li>Everything in Core (17 databases)</li><li>Insurance Claims + Emergency Card</li><li>Contractor Quotes comparison</li><li>Project Materials tracking</li></ul>
+        <a class="btn btn-amber" href="https://whop.com/osama-rizk/new-homeowner-os-homeowner-bundle/">Get the Bundle</a>
+        <p class="guarantee-line">14-day money-back guarantee</p></div></div>
+
+  <h2>Questions</h2>
+  <details><summary>I bought my home years ago. Still useful?</summary><p>Yes — warranties, vendors, maintenance, and costs matter every year. The first-year framing just makes setup guided.</p></details><details><summary>Can my partner use it too?</summary><p>Yes. Duplicate it into a shared Notion workspace and you both see the same home system.</p></details><details><summary>Do I need a paid Notion plan?</summary><p>No. It runs fully on Notion&#x27;s free plan.</p></details>
+  <details><summary>What if it isn't for me?</summary><p>Every paid template carries a 14-day money-back guarantee. Message us through Whop and you'll be refunded in full, no questions asked.</p></details>
+  <details><summary>How do I receive it?</summary><p>Instantly after checkout on Whop: you get a private link and password, duplicate the template into your Notion workspace, and follow the built-in Start Here guide.</p></details>
+
+  <section class="cta">
+    <h2>Start calm, today.</h2>
+    <p>Fourteen days to change your mind. A lifetime of updates if you stay.</p>
+    <a class="btn btn-amber" href="https://whop.com/osama-rizk/new-homeowner-os-homeowner-bundle/">Get the Bundle — $29</a>
+  </section>
+</main>
+
+<footer><div class="wrap foot-in">
+  <span>© TemplateCalm by Osama Rizk</span>
+  <span><a href="index.html">All templates</a> · <a href="https://whop.com/osama-rizk">Store on Whop</a></span>
+</div></footer>
+</body>
+</html>

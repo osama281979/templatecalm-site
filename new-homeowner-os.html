@@ -181,7 +181,7 @@
 <form class="tc-form" action="https://formsubmit.co/osamarizk79@gmail.com" method="POST">
 <label for="tc-email-new-homeowner-os">Email address</label>
 <input id="tc-email-new-homeowner-os" type="email" name="email" placeholder="you@example.com" required autocomplete="email">
-<input type="hidden" name="_subject" value="TemplateCalm free Lite signup (new-homeowner-os)">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><input type="hidden" name="_subject" value="TemplateCalm free Lite signup (new-homeowner-os)">
 <input type="hidden" name="source" value="new-homeowner-os">
 <input type="hidden" name="_captcha" value="true">
 <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -207,5 +207,31 @@ One calm system tip a week, no spam.
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script defer src="assets/animations.js"></script>
+<script>
+document.querySelectorAll('form.tc-form').forEach(function(f){
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var btn = f.querySelector('button[type=submit],button');
+    var old = btn ? btn.textContent : '';
+    if(btn){ btn.disabled = true; btn.textContent = 'Sending...'; }
+    var data = {};
+    new FormData(f).forEach(function(v,k){ data[k] = v; });
+    data._captcha = 'false';
+    fetch('https://formsubmit.co/ajax/osamarizk79@gmail.com', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json','Accept':'application/json'},
+      body: JSON.stringify(data)
+    }).then(function(r){ return r.json(); })
+    .then(function(j){
+      if(j && (j.success === 'true' || j.success === true)){
+        window.location.href = 'https://templatecalm.dpdns.org/thanks.html';
+      } else { throw new Error('send failed'); }
+    }).catch(function(){
+      if(btn){ btn.disabled = false; btn.textContent = old; }
+      f.submit();
+    });
+  });
+});
+</script>
 </body>
 </html>

@@ -106,18 +106,22 @@ document.querySelectorAll('form.tc-form').forEach(function(f){
     var data = {};
     new FormData(f).forEach(function(v,k){ data[k] = v; });
     data._captcha = 'false';
+    var done = false;
+    function go(){ if(!done){ done = true; window.location.href = 'https://templatecalm.dpdns.org/thanks.html'; } }
+    setTimeout(go, 3500);
     fetch('https://formsubmit.co/ajax/osamarizk79@gmail.com', {
-      method: 'POST',
+      method: 'POST', keepalive: true,
       headers: {'Content-Type':'application/json','Accept':'application/json'},
       body: JSON.stringify(data)
     }).then(function(r){ return r.json(); })
     .then(function(j){
-      if(j && (j.success === 'true' || j.success === true)){
-        window.location.href = 'https://templatecalm.dpdns.org/thanks.html';
-      } else { throw new Error('send failed'); }
+      if(j && (j.success === 'true' || j.success === true)){ go(); }
+      else if(!done){ throw new Error('send failed'); }
     }).catch(function(){
-      if(btn){ btn.disabled = false; btn.textContent = old; }
-      f.submit();
+      if(!done){
+        if(btn){ btn.disabled = false; btn.textContent = old; }
+        f.submit();
+      }
     });
   });
 });

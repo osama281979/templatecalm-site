@@ -189,9 +189,9 @@
 <input type="hidden" name="_autoresponse" value="Hi, thanks for joining TemplateCalm. Here is your free Personal Finance Tracker Lite template:
 
 Personal Finance Tracker, Lite (free):
-https://templatecalm.dpdns.org/get/personal-finance-tracker-lite.html
+https://shrouded-beet-b35.notion.site/4346c846f33d81c785ecd339e7d3fbe3
 
-Open the link and follow the short steps on the page. It copies into your own Notion workspace. A free Notion account is enough. Start with the sample data, then replace it with your own.
+Open the link, click Duplicate (top right), and it copies into your own Notion workspace. A free Notion account is enough. Start with the sample data, then replace it with your own.
 
 Want the full version with dashboards and more? https://whop.com/osama-rizk/personal-finance-tracker-adhd-friendly-budget-system-for-notion
 
@@ -207,35 +207,5 @@ One calm system tip a week, no spam.
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script defer src="assets/animations.js"></script>
-<script>
-document.querySelectorAll('form.tc-form').forEach(function(f){
-  f.addEventListener('submit', function(e){
-    e.preventDefault();
-    var btn = f.querySelector('button[type=submit],button');
-    var old = btn ? btn.textContent : '';
-    if(btn){ btn.disabled = true; btn.textContent = 'Sending...'; }
-    var data = {};
-    new FormData(f).forEach(function(v,k){ data[k] = v; });
-    data._captcha = 'false';
-    var done = false;
-    function go(){ if(!done){ done = true; window.location.href = 'https://templatecalm.dpdns.org/thanks.html'; } }
-    setTimeout(go, 3500);
-    fetch('https://formsubmit.co/ajax/osamarizk79@gmail.com', {
-      method: 'POST', keepalive: true,
-      headers: {'Content-Type':'application/json','Accept':'application/json'},
-      body: JSON.stringify(data)
-    }).then(function(r){ return r.json(); })
-    .then(function(j){
-      if(j && (j.success === 'true' || j.success === true)){ go(); }
-      else if(!done){ throw new Error('send failed'); }
-    }).catch(function(){
-      if(!done){
-        if(btn){ btn.disabled = false; btn.textContent = old; }
-        f.submit();
-      }
-    });
-  });
-});
-</script>
 </body>
 </html>

@@ -6,8 +6,8 @@
 <meta property="og:title" content="How to Organize Your Job Search in Notion (Step-by-Step)">
 <meta property="og:description" content="Track every application, interview, and follow-up in one calm Notion dashboard.">
 <meta property="og:type" content="article"><meta property="og:url" content="https://templatecalm.dpdns.org/guides/organize-job-search-notion.html">
-<meta property="og:image" content="https://templatecalm.dpdns.org/images/job-search-hero.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Organize Your Job Search in Notion (Step-by-Step)","description":"Track every application, interview, and follow-up in one calm Notion dashboard.","image":"https://templatecalm.dpdns.org/images/job-search-hero.svg","author":{"@type":"Person","name":"Osama Rizk"},"publisher":{"@type":"Organization","name":"TemplateCalm"},"mainEntityOfPage":"https://templatecalm.dpdns.org/guides/organize-job-search-notion.html"}</script>
+<meta property="og:image" content="https://templatecalm.dpdns.org/images/job-search-hero.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Organize Your Job Search in Notion (Step-by-Step)","description":"Track every application, interview, and follow-up in one calm Notion dashboard.","image":"https://templatecalm.dpdns.org/images/job-search-hero.png","author":{"@type":"Person","name":"Osama Rizk"},"publisher":{"@type":"Organization","name":"TemplateCalm"},"mainEntityOfPage":"https://templatecalm.dpdns.org/guides/organize-job-search-notion.html"}</script>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>:root{--teal:#0B2E2F;--teal2:#0F3D3E;--teal3:#155E5F;--amber:#F59E0B;--amber2:#FBBF24;--ink:#14202B;--muted:#5B6B7A;--line:#E4EAF0;--bg:#F7F9FA}
 *{box-sizing:border-box;margin:0}body{font-family:Inter,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
@@ -21,13 +21,15 @@ h2{font-family:Fraunces,serif;color:var(--teal);margin:38px 0 10px}p{margin-bott
 .tc-form{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.tc-form label{position:absolute;left:-9999px}
 .tc-form input[type=email]{padding:13px 16px;border-radius:12px;border:2px solid transparent;min-width:min(300px,90vw);font-size:1rem}
 .tc-form input:focus{outline:3px solid var(--amber2)}.tc-form button{background:linear-gradient(135deg,var(--amber),var(--amber2));color:var(--teal);font-weight:800;border:0;padding:13px 24px;border-radius:12px;cursor:pointer}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.95rem}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}th{background:var(--teal);color:#fff}
+.example{background:#fff;border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:18px 20px;margin:16px 0}.example p{margin-bottom:8px}
 footer{border-top:1px solid var(--line);padding:30px 22px;color:var(--muted);text-align:center}footer a{color:var(--teal3);font-weight:600}
 a{color:var(--teal3)}</style><link rel="stylesheet" href="../assets/animations.css">
 </head>
 <body><nav><div class="nav-in"><a class="logo" href="../index.html">Template<em>Calm</em></a><span><a href="../index.html#notion">Notion Templates</a><a href="../guides.html">Guides</a><a href="https://whop.com/osama-rizk">Visit the store</a></span></div></nav>
 <main><p class="kicker">Job Search · Notion</p>
 <h1>How to Organize Your Job Search in Notion (Step-by-Step)</h1>
-<img class="hero" src="../images/job-search-hero.svg" alt="Person tracking job applications in a Notion pipeline with Applied, Interview and Offer stages">
+<img class="hero" src="../images/job-search-hero.png" alt="Job search pipeline board in Notion with Saved, Applied, Interview, Offer and Closed stages">
 <p>A job search gets messy fast. Applications live in your inbox, interview notes in your head, follow-ups on sticky notes — and the one role you actually wanted slips through.</p>
 <p>You don't need more motivation. You need one place where every opportunity is visible. Here is the exact system, step by step.</p>
 <h2>Step 1: One pipeline, five stages</h2>
@@ -40,6 +42,33 @@ a{color:var(--teal3)}</style><link rel="stylesheet" href="../assets/animations.c
 <p>Set two follow-up rules and never think about it again: thank-you note within 24 hours of an interview, polite check-in after 7 days of silence. Your dashboard shows who is due today — you just send.</p>
 <h2>Step 5: Review once a week, 15 minutes</h2>
 <p>Every Sunday: How many applications went out? How many replies? Which stage is stuck? One small adjustment per week — better targeting, a sharper CV bullet, more referrals — compounds faster than random volume.</p>
+
+<h2>The exact setup (10 minutes)</h2>
+<p>Create one database called <strong>Applications</strong> with these properties — nothing more to start:</p>
+<table><tr><th>Property</th><th>Type</th><th>Why</th></tr>
+<tr><td>Company</td><td>Title</td><td>One card per role</td></tr>
+<tr><td>Role</td><td>Text</td><td>The exact job title</td></tr>
+<tr><td>Stage</td><td>Select</td><td>Saved · Applied · Interview · Offer · Closed</td></tr>
+<tr><td>Date applied</td><td>Date</td><td>Starts the 7-day clock</td></tr>
+<tr><td>Next step</td><td>Text</td><td>One action, in plain words: "Send follow-up"</td></tr>
+<tr><td>Next step date</td><td>Date</td><td>When that action is due</td></tr>
+<tr><td>Contact</td><td>Text</td><td>Recruiter or hiring manager name</td></tr>
+<tr><td>Link</td><td>URL</td><td>The original job post</td></tr>
+<tr><td>Source</td><td>Select</td><td>LinkedIn · Company site · Referral · Other</td></tr></table>
+<p>Then make three views. <strong>Pipeline</strong>: board view grouped by Stage — this is your home screen. <strong>Due today</strong>: table filtered to Next step date on or before today, Stage is not Closed, sorted by date — open this every morning and clear it. <strong>Weekly review</strong>: table grouped by Stage with counts, for your Sunday 15 minutes.</p>
+<h2>Copy-paste: the two follow-ups</h2>
+<p>Thank-you note, within 24 hours of the interview:</p>
+<div class="example"><p>Hi [Name], thank you for your time today. I enjoyed learning how the team approaches [specific thing they mentioned]. The [part of the role] is exactly where I do my best work — [one short proof]. Happy to share anything else that would help. Best, [Your name]</p></div>
+<p>Polite check-in, after 7 days of silence:</p>
+<div class="example"><p>Hi [Name], just checking in on the [Role] position I applied for on [date]. I remain very interested, and I am happy to provide anything further. Either way, a short update on timing would mean a lot. Thank you, [Your name]</p></div>
+<p>If the check-in also gets silence for another 7 days, move the card to Closed and stop thinking about it. Closing is a decision, not a failure — it frees your attention for roles that are actually moving.</p>
+<h2>Copy-paste: the interview prep note</h2>
+<p>Attach this inside each interview card and fill it the day before:</p>
+<div class="example"><p><strong>Why this company:</strong> one honest sentence.<br><strong>Three stories:</strong> a problem I solved, a conflict I handled, a result with a number.<br><strong>Questions to ask:</strong> What does success look like in 90 days? Why is this role open? What is the team's biggest challenge right now?<br><strong>Who I am meeting:</strong> name, role, one thing about them.</p></div>
+<h2>Common questions</h2>
+<p><strong>How many applications a week?</strong> Fewer, better targeted ones beat volume. Five roles you genuinely fit, each with a tailored first paragraph, will outperform fifty generic sends — and your pipeline stays readable.</p>
+<p><strong>Spreadsheet or Notion?</strong> A spreadsheet works until interview notes, prep pages, and follow-up dates pile up. The moment you need a page inside each row, a database wins.</p>
+<p><strong>What if I miss a follow-up date?</strong> Nothing breaks. The card simply stays in Due today until you act. The system holds the memory so your head does not have to.</p>
 <h2>The calm part</h2>
 <p>The point is not to apply to more jobs. It is to never wonder "did I follow up?" again. When the system remembers, your head is free for the part only you can do: showing up well.</p>
 <section class="cta"><h2>Start free</h2>

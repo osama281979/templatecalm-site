@@ -1,0 +1,4 @@
+/* TemplateCalm motion: transform/opacity only, no layout shift */
+.card,.btn,a.button{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
+@media (hover:hover){.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(11,46,47,.14)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.card:hover{transform:none}}
